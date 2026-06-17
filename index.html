@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aakash | Full Stack Developer</title>
+  <title>Preeti | BIO-TECH STUDENT</title>
   
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230f172a%22/><text x=%2250%25%22 y=%2254%25%22 font-family=%22'Montserrat', sans-serif%22 font-weight=%22800%22 font-size=%2275%22 fill=%22%23ffffff%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22>A</text></svg>" type="image/svg+xml" />
   <link rel="alternate icon" href="favicon.ico" />
@@ -208,7 +208,7 @@
     .skills-container { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
     .skill-content h2 { font-size: 2.2rem; font-weight: 700; margin-bottom: 2rem; background: linear-gradient(135deg, var(--light) 0%, var(--primary-light) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
     .skill-content img { animation: floatImage 6s ease-in-out infinite; width: 100%; filter: drop-shadow(0 20px 30px rgba(0,0,0,0.5)); }
-    .skill-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .skill-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
     
     .skill-item { background: rgba(15, 23, 42, 0.5); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 20px; padding: 1.5rem 1rem; display: flex; flex-direction: column; align-items: center; text-align: center; transition: all 0.4s ease; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);}
     .skill-item:hover { transform: translateY(-8px); border-color: rgba(99, 102, 241, 0.4); box-shadow: 0 15px 40px rgba(99, 102, 241, 0.2); }
@@ -237,9 +237,7 @@
     .project-title { font-size: 1.3rem; font-weight: 700; margin-bottom: 0.8rem; line-height: 1.3; }
     .project-desc { color: #94A3B8; font-size: 0.95rem; line-height: 1.6; }
 
-    /* =========================================
-       NEW: Coding Profiles Section
-       ========================================= */
+    /* Coding Profiles Section */
     .profiles-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem; max-width: 1000px; margin: 0 auto; }
     .profile-card { background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(16px); border-radius: 20px; padding: 2rem; border: 1px solid rgba(255,255,255,0.05); transition: all 0.3s ease; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
     .profile-card:hover { transform: translateY(-5px); border-color: rgba(99, 102, 241, 0.3); box-shadow: 0 15px 40px rgba(0,0,0,0.4); }
@@ -271,9 +269,7 @@
     
     .git-circle { width: 60px; height: 60px; border-radius: 50%; border: 4px solid rgba(255,255,255,0.1); border-right-color: #2dd4bf; border-bottom-color: #2dd4bf; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; font-weight: 700; margin-left: auto; margin-top: -3rem; margin-bottom: 1rem;}
 
-    /* =========================================
-       NEW: Education Journey Timeline
-       ========================================= */
+    /* Education Journey Timeline */
     .timeline { position: relative; max-width: 800px; margin: 0 auto; padding: 2rem 0; }
     .timeline::before { content: ''; position: absolute; top: 0; left: 19px; height: 100%; width: 2px; background: rgba(99, 102, 241, 0.3); }
     
@@ -384,16 +380,14 @@
   
   <nav class="navbar">
     <div class="container nav-container">
-      <a href="#" class="logo"><i class="fas fa-code"></i> AKA<span>SH</span></a>
+      <a href="#" class="logo"><i class="fas fa-dna"></i>PREE<span>TI</span></a>
       <div class="nav-links">
         <a href="#home">Home</a>
         <a href="#services">Services</a>
         <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#coding-profiles">Profiles</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
-        <a href="cv.pdf" target="_blank" class="nav-resume-btn"><i class="fas fa-file-pdf"></i> Resume</a>
+        <a href="preeticv.pdf" target="_blank" class="nav-resume-btn"><i class="fas fa-file-pdf"></i> Resume</a>
       </div>
       <div class="menu-btn"><i class="fas fa-bars"></i></div>
     </div>
@@ -402,20 +396,20 @@
   <section id="home" class="hero">
     <div class="container hero-grid">
       <div class="hero-content">
-        <h1>Hi, I'm <span class="typing-text">AAKASH</span></h1>
-        <p>🚀 Full Stack Developer specialized in creating high-performance web applications, mobile solutions, and robust backend systems.</p>
+        <h1>Hi, I'm <span class="typing-text">PREETI</span></h1>
+        <p>🚀 M.Sc. Biotechnology student specializing in Molecular techniques, analytical research, and computational data interpretation models.</p>
         
         <div class="hero-buttons">
           <a href="#contact" class="btn"><i class="fas fa-paper-plane"></i> Let's Connect</a>
-          <a href="cv.pdf" target="_blank" class="btn btn-secondary"><i class="fas fa-eye"></i> View CV</a>
+          <a href="preeticv.pdf" target="_blank" class="btn btn-secondary"><i class="fas fa-eye"></i> View CV</a>
         </div>
       </div>
       
       <div class="hero-image">
-        <div class="circular-image"><img src="aakashsingh.png" alt="AAKASH"></div>
-        <div class="tech-bubble"><i class="fab fa-node-js" style="color: #8CC84B;"></i></div>
-        <div class="tech-bubble"><i class="fab fa-react" style="color: #61DAFB;"></i></div>
-        <div class="tech-bubble"><i class="fab fa-laravel" style="color: #FF2D20;"></i></div>
+        <div class="circular-image"><img src="preeti.jpeg" alt="PREETI"></div>
+        <div class="tech-bubble"><i class="fas fa-microscope" style="color: #8CC84B;"></i></div>
+        <div class="tech-bubble"><i class="fas fa-dna" style="color: #61DAFB;"></i></div>
+        <div class="tech-bubble"><i class="fas fa-flask" style="color: #FF2D20;"></i></div>
         </div>
     </div>
   </section>
@@ -424,50 +418,50 @@
     <div class="container">
       <div class="section-header">
         <h2 class="section-title">What I Do <span>💼</span></h2>
-        <p class="section-subtitle">I offer comprehensive full-stack development services tailored to your specific needs</p>
+        <p class="section-subtitle">Comprehensive bioprocess operations and research design capabilities</p>
       </div>
       
       <div class="services-grid">
         <div class="service-card reveal">
-          <div class="service-icon"><i class="fas fa-desktop"></i></div>
-          <h3 class="service-title">Web Development</h3>
-          <p class="service-desc">Creating responsive, high-performance websites and web applications with modern technologies.</p>
-          <div class="service-tags"><span class="s-tag">React.js</span><span class="s-tag">Next.js</span></div>
+          <div class="service-icon"><i class="fas fa-microscope"></i></div>
+          <h3 class="service-title">Molecular Research</h3>
+          <p class="service-desc">Applying gene extraction, replication assay protocols, and genetic profiling metrics safely.</p>
+          <div class="service-tags"><span class="s-tag">PCR Analysis</span><span class="s-tag">Electrophoresis</span></div>
         </div>
         
         <div class="service-card reveal">
-          <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
-          <h3 class="service-title">Mobile App Development</h3>
-          <p class="service-desc">Building cross-platform mobile applications using Flutter and native solutions.</p>
-          <div class="service-tags"><span class="s-tag">Flutter</span><span class="s-tag">Dart</span></div>
+          <div class="service-icon"><i class="fas fa-vial"></i></div>
+          <h3 class="service-title">Cell Culture & Assays</h3>
+          <p class="service-desc">Maintaining robust primary lines, managing contamination barriers, and optimizing media scaling environments.</p>
+          <div class="service-tags"><span class="s-tag">In-Vitro Culture</span><span class="s-tag">Bio-banking</span></div>
         </div>
         
         <div class="service-card reveal">
-          <div class="service-icon"><i class="fas fa-server"></i></div>
-          <h3 class="service-title">Frontend Development</h3>
-          <p class="service-desc">Developing robust, scalable frontend systems using React, Vue.js, and other modern frameworks.</p>
-          <div class="service-tags"><span class="s-tag">React</span><span class="s-tag">Vue.js</span></div>
+          <div class="service-icon"><i class="fas fa-chart-bar"></i></div>
+          <h3 class="service-title">Analytical Operations</h3>
+          <p class="service-desc">Running precision validation tests, complex sample separation strategies, and quality evaluations.</p>
+          <div class="service-tags"><span class="s-tag">HPLC Systems</span><span class="s-tag">Spectroscopy</span></div>
         </div>
         
         <div class="service-card reveal">
-          <div class="service-icon"><i class="fas fa-database"></i></div>
-          <h3 class="service-title">Database Design</h3>
-          <p class="service-desc">Creating efficient database architectures with MySQL, MongoDB, Firebase, and other solutions.</p>
-          <div class="service-tags"><span class="s-tag">MySQL</span><span class="s-tag">MongoDB</span></div>
+          <div class="service-icon"><i class="fas fa-laptop-medical"></i></div>
+          <h3 class="service-title">Computational Bioanalytics</h3>
+          <p class="service-desc">Aligning sequence chains, parsing structural configurations, and cleaning big genomic arrays.</p>
+          <div class="service-tags"><span class="s-tag">BLAST Maps</span><span class="s-tag">Biostatistics</span></div>
         </div>
         
         <div class="service-card reveal">
-          <div class="service-icon"><i class="fas fa-chart-line"></i></div>
-          <h3 class="service-title">Admin Dashboards</h3>
-          <p class="service-desc">Building comprehensive admin panels and analytics dashboards for business management.</p>
-          <div class="service-tags"><span class="s-tag">Vite</span><span class="s-tag">Tailwind CSS</span></div>
+          <div class="service-icon"><i class="fas fa-tasks"></i></div>
+          <h3 class="service-title">Project Architecture</h3>
+          <p class="service-desc">Coordinating matrix timelines, ensuring regulatory standard adjustments, and writing research logs.</p>
+          <div class="service-tags"><span class="s-tag">GLP Compliance</span><span class="s-tag">R&D Roadmap</span></div>
         </div>
         
         <div class="service-card reveal">
-          <div class="service-icon"><i class="fas fa-code-branch"></i></div>
-          <h3 class="service-title">API Development</h3>
-          <p class="service-desc">Creating RESTful and GraphQL APIs for seamless integration between various systems.</p>
-          <div class="service-tags"><span class="s-tag">RESTful APIs</span><span class="s-tag">Postman</span></div>
+          <div class="service-icon"><i class="fas fa-people-arrows"></i></div>
+          <h3 class="service-title">Cross-Team Synergy</h3>
+          <p class="service-desc">Bridging laboratory raw data findings with technical deployment teams and external asset stakeholders.</p>
+          <div class="service-tags"><span class="s-tag">Technical Briefs</span><span class="s-tag">Data Review</span></div>
         </div>
       </div>
     </div>
@@ -478,175 +472,20 @@
     <div class="section-header"><h2 class="section-title">Skills & Expertise <span>✨</span></h2></div>
     <div class="skills-container">
       <div class="skill-content reveal">
-        <h2>Technical Proficiency</h2>
+        <h2>Biotech Core Domains</h2>
         <div class="skill-grid">
-          <div class="skill-item"><div class="skill-icon"><i class="fab fa-react"></i></div><h4 class="skill-name">React</h4><div class="skill-level"><div class="skill-progress" style="width: 95%;"></div></div></div>
-          <div class="skill-item"><div class="skill-icon"><i class="fas fa-bolt"></i></div><h4 class="skill-name">Next.js</h4><div class="skill-level"><div class="skill-progress" style="width: 90%;"></div></div></div>
-          <div class="skill-item"><div class="skill-icon"><i class="fas fa-database"></i></div><h4 class="skill-name">MySQL</h4><div class="skill-level"><div class="skill-progress" style="width: 90%;"></div></div></div>
-          <div class="skill-item"><div class="skill-icon"><i class="fab fa-js"></i></div><h4 class="skill-name">JavaScript</h4><div class="skill-level"><div class="skill-progress" style="width: 95%;"></div></div></div>
-          <div class="skill-item"><div class="skill-icon"><i class="fas fa-leaf"></i></div><h4 class="skill-name">MongoDB</h4><div class="skill-level"><div class="skill-progress" style="width: 85%;"></div></div></div>
-          <div class="skill-item"><div class="skill-icon"><i class="fab fa-github"></i></div><h4 class="skill-name">Git/GitHub</h4><div class="skill-level"><div class="skill-progress" style="width: 90%;"></div></div></div>
-          <div class="skill-item"><div class="skill-icon"><i class="fa-brands fa-aws"></i></div><h4 class="skill-name">AWS</h4><div class="skill-level"><div class="skill-progress" style="width: 95%;"></div></div></div>
-          <div class="skill-item"><div class="skill-icon"><i class="fa-brands fa-docker"></i></div><h4 class="skill-name">DOCKER</h4><div class="skill-level"><div class="skill-progress" style="width: 85%;"></div></div></div>
-          <div class="skill-item"><div class="skill-icon"><i class="fa-brands fa-java"></i></div><h4 class="skill-name">JAVA</h4><div class="skill-level"><div class="skill-progress" style="width: 90%;"></div></div></div>
-          
+          <div class="skill-item"><div class="skill-icon"><i class="fas fa-dna"></i></div><h4 class="skill-name">Molecular Biology Techniques</h4><div class="skill-level"><div class="skill-progress" style="width: 95%;"></div></div></div>
+          <div class="skill-item"><div class="skill-icon"><i class="fas fa-eye-dropper"></i></div><h4 class="skill-name">Cell Culture</h4><div class="skill-level"><div class="skill-progress" style="width: 92%;"></div></div></div>
+          <div class="skill-item"><div class="skill-icon"><i class="fas fa-vials"></i></div><h4 class="skill-name">Analytical Testing</h4><div class="skill-level"><div class="skill-progress" style="width: 90%;"></div></div></div>
+          <div class="skill-item"><div class="skill-icon"><i class="fas fa-calculator"></i></div><h4 class="skill-name">Bioinformatics & Data Analysis</h4><div class="skill-level"><div class="skill-progress" style="width: 88%;"></div></div></div>
+          <div class="skill-item"><div class="skill-icon"><i class="fas fa-chart-line"></i></div><h4 class="skill-name">Data Interpretation & Problem Solving</h4><div class="skill-level"><div class="skill-progress" style="width: 94%;"></div></div></div>
+          <div class="skill-item"><div class="skill-icon"><i class="fas fa-project-diagram"></i></div><h4 class="skill-name">Cross-Functional Communication & Project Management</h4><div class="skill-level"><div class="skill-progress" style="width: 91%;"></div></div></div>
         </div>
       </div>
-      <div class="skill-content reveal"><img src="https://cdn3d.iconscout.com/3d/premium/thumb/web-development-3d-illustration-download-in-png-blend-fbx-gltf-file-formats--design-website-programming-seo-pack-illustrations-4674328.png" style="width: 100%; border-radius: 20px;" alt="Development 3D Illustration"></div>
+      <div class="skill-content reveal"><img src="https://cdn3d.iconscout.com/3d/premium/thumb/web-development-3d-illustration-download-in-png-blend-fbx-gltf-file-formats--design-website-programming-seo-pack-illustrations-4674328.png" style="width: 100%; border-radius: 20px; filter: hue-rotate(140deg);" alt="Research & Development 3D Illustration"></div>
     </div>
   </div>
 </section>
-
-  <section id="projects" class="section">
-    <div class="container">
-      <div class="section-header"><h2 class="section-title">My Projects <span>📁</span></h2></div>
-      <div class="projects-grid">
-        
-        <div class="project-card reveal">
-          <div class="project-image">
-            <img src="01.png">
-            <div class="project-overlay">
-              <div class="project-links">
-                <a href="https://github.com/akashsingh7432/-Lok-Sabha-Election-Predictive-Analytics-using-Python" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
-                <a href="https://github.com/akashsingh7432/-Lok-Sabha-Election-Predictive-Analytics-using-Python" target="_blank" class="project-link"><i class="fas fa-eye"></i></a>
-              </div>
-            </div>
-          </div>
-          <div class="project-content">
-            <span class="project-tag">Python & ML</span>
-            <h3 class="project-title">Lok Sabha Election Predictive Analytics</h3>
-            <p class="project-desc">Predictive analytics for the 2024 Lok Sabha Election using Python, analyzing voting patterns and building estimation models.</p>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-image">
-            <img src="02.png">
-            <div class="project-overlay">
-              <div class="project-links">
-                <a href="https://github.com/akashsingh7432/Deep-Packet-Inspection-System--DPI-System" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
-                <a href="https://github.com/akashsingh7432/Deep-Packet-Inspection-System--DPI-System" target="_blank" class="project-link"><i class="fas fa-eye"></i></a>
-              </div>
-            </div>
-          </div>
-          <div class="project-content">
-            <span class="project-tag">Cybersecurity</span>
-            <h3 class="project-title">Deep Packet Inspection System (DPI)</h3>
-            <p class="project-desc">Advanced network security project focused on analyzing packet data to identify and filter network traffic based on deep inspection techniques.</p>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-image">
-            <img src="03.png">
-            <div class="project-overlay">
-              <div class="project-links">
-                <a href="https://github.com/akashsingh7432/Omni-Dynamic-Saas-E-commerce-" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
-                <a href="https://github.com/akashsingh7432/Omni-Dynamic-Saas-E-commerce-" target="_blank" class="project-link"><i class="fas fa-eye"></i></a>
-              </div>
-            </div>
-          </div>
-          <div class="project-content">
-            <span class="project-tag">Full Stack SaaS</span>
-            <h3 class="project-title">Omni-Dynamic SaaS E-commerce</h3>
-            <p class="project-desc">A highly dynamic and scalable SaaS engine architecture for e-commerce platforms using Vite and Node.js.</p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section id="coding-profiles" class="section">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">Coding Profiles <span>💻</span></h2>
-        <p class="section-subtitle">Consistent problem solver & active open-source contributor</p>
-      </div>
-      
-      <div class="profiles-grid">
-        
-        <div class="profile-card reveal">
-          <div class="profile-header">
-            <i class="fas fa-code" style="color: #f59e0b; font-size: 1.5rem;"></i>
-            <h3>akashsingh7432</h3>
-            <span class="rank">#1162589</span>
-          </div>
-          
-          <div class="stats-row">
-            <div class="circle-chart"><span>141</span></div>
-            <div class="difficulty-bars">
-               <div class="diff-item">
-                 <span style="color: #10b981; font-weight: 500;">Easy</span> 
-                 <span style="color: #CBD5E1;">59 / 932</span>
-               </div>
-               <div class="diff-item">
-                 <span style="color: #f59e0b; font-weight: 500;">Medium</span> 
-                 <span style="color: #CBD5E1;">65 / 2027</span>
-               </div>
-               <div class="diff-item">
-                 <span style="color: #ef4444; font-weight: 500;">Hard</span> 
-                 <span style="color: #CBD5E1;">17/ 915</span>
-               </div>
-            </div>
-          </div>
-          
-          <div class="recent-activity">
-            <h4>Recent Activities</h4>
-            <div class="activity-item">
-              <span>26.3.14</span> <span class="badge ac">AC</span> <span>Java</span> <span>Palindrome Linked List</span>
-            </div>
-            <div class="activity-item">
-              <span>26.3.13</span> <span class="badge wa">WA</span> <span>Java</span> <span>Palindrome Linked List</span>
-            </div>
-            <div class="activity-item">
-              <span>26.3.12</span> <span class="badge ac">AC</span> <span>Java</span> <span>Linked List Cycle II</span>
-            </div>
-            <div class="activity-item">
-              <span>26.3.10</span> <span class="badge ac">AC</span> <span>Java</span> <span>Rotate Array</span>
-            </div>
-            <div class="activity-item">
-              <span>26.3.10</span> <span class="badge re">RE</span> <span>Java</span> <span>Rotate Array</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="profile-card reveal" style="display: flex; flex-direction: column;">
-          <h3 class="github-title">Aakash Singh's GitHub Stats</h3>
-          
-          <div class="github-stats-list">
-            <div class="git-stat-item">
-              <span><i class="far fa-star"></i> Total Stars Earned:</span>
-              <span class="git-stat-val">5</span>
-            </div>
-            <div class="git-stat-item">
-              <span><i class="fas fa-history"></i> Total Commits (last year):</span>
-              <span class="git-stat-val">459</span>
-            </div>
-            <div class="git-stat-item">
-              <span><i class="fas fa-code-branch"></i> Total PRs:</span>
-              <span class="git-stat-val">32</span>
-            </div>
-            <div class="git-stat-item">
-              <span><i class="fas fa-exclamation-circle"></i> Total Repositories:</span>
-              <span class="git-stat-val">56</span>
-            </div>
-            <div class="git-stat-item">
-              <span><i class="fas fa-book"></i> Contributed to (last year):</span>
-              <span class="git-stat-val">28</span>
-            </div>
-          </div>
-          
-          <div class="git-circle">B+</div>
-          
-          <a href="https://github.com/akashsingh7432" target="_blank" class="github-link">
-            <i class="fab fa-github"></i> akashsingh7432 on GitHub
-          </a>
-        </div>
-
-      </div>
-    </div>
-  </section>
 
   <section id="education" class="section">
     <div class="container">
@@ -661,10 +500,10 @@
           <div class="timeline-dot"></div>
           <div class="timeline-content">
             <span class="timeline-date">Aug 2023 - Present</span>
-            <h3>Bachelor of Technology - Computer Science</h3>
+            <h3>Master of Science - Biotechnology</h3>
             <p><i class="fas fa-university" style="color: var(--primary-light);"></i> Lovely Professional University, Phagwara, Punjab</p>
             <div class="grade-badge">
-              <i class="fas fa-star"></i> CGPA: 7.00
+              <i class="fas fa-star"></i> CGPA: 6.00
             </div>
           </div>
         </div>
@@ -672,11 +511,23 @@
         <div class="timeline-item reveal">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
-            <span class="timeline-date">Apr 2022 - Apr 2023</span>
+            <span class="timeline-date">Aug 2020 - May 2023</span>
+            <h3>Bachelor of Science</h3>
+            <p><i class="fas fa-university" style="color: var(--primary-light);"></i> College of Computer Science and Information Tech, Latur</p>
+            <div class="grade-badge">
+              <i class="fas fa-star"></i> CGPA: 9.00
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Apr 2018 - Apr 2020</span>
             <h3>Intermediate (12th Grade)</h3>
-            <p><i class="fas fa-school" style="color: var(--primary-light);"></i> Jamuni Lal College, Hajipur, Bihar</p>
+            <p><i class="fas fa-school" style="color: var(--primary-light);"></i> Saint Mary College of Science and Arts</p>
             <div class="grade-badge" style="background: rgba(45, 212, 191, 0.1); color: #2dd4bf; border-color: rgba(45, 212, 191, 0.2);">
-              <i class="fas fa-check-circle"></i> Percentage: 62%
+              <i class="fas fa-check-circle"></i> Percentage: 74%
             </div>
           </div>
         </div>
@@ -684,11 +535,11 @@
         <div class="timeline-item reveal">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
-            <span class="timeline-date">Apr 2020 - Apr 2021</span>
+            <span class="timeline-date">Apr 2017 - Apr 2018</span>
             <h3>Matriculation (10th Grade)</h3>
-            <p><i class="fas fa-book-reader" style="color: var(--primary-light);"></i> Vaishali Central Public School, Vaishali, Bihar</p>
+            <p><i class="fas fa-book-reader" style="color: var(--primary-light);"></i> Saint Joseph School, Vaijapur</p>
             <div class="grade-badge" style="background: rgba(99, 102, 241, 0.1); color: var(--primary-light); border-color: rgba(99, 102, 241, 0.2);">
-              <i class="fas fa-award"></i> Percentage: 70%
+              <i class="fas fa-award"></i> Percentage: 84%
             </div>
           </div>
         </div>
@@ -706,7 +557,7 @@
     <div class="services-grid">
       <div class="service-card reveal" style="padding: 1.5rem; border-left: 4px solid var(--primary);">
         <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;"><i class="fas fa-certificate" style="font-size: 2rem; color: var(--primary);"></i><span style="font-size: 0.7rem; background: rgba(255,255,255,0.05); padding: 2px 8px; border-radius: 10px;">2024</span></div>
-        <h3 class="service-title" style="font-size: 1.1rem; margin-bottom: 0.5rem;">university of colorado boulder</h3>
+        <h3 class="service-title" style="font-size: 1.1rem; margin-bottom: 0.5rem;">University of Colorado Boulder</h3>
         <p class="service-desc" style="font-size: 0.85rem; margin-bottom: 1rem;">Fundamentals of Network Communication.</p>
         <a href="fundamental.pdf" target="_blank" style="color: var(--primary-light); text-decoration: none; font-size: 0.8rem; font-weight: 600;">View Certificate <i class="fas fa-external-link-alt"></i></a>
       </div>
@@ -766,7 +617,7 @@
               <div class="contact-icon"><i class="fas fa-envelope"></i></div>
               <div class="contact-text">
                 <h4>Email</h4>
-                <p>abhiakash403@gmail.com</p>
+                <p>preetibele65@gmail.com</p>
               </div>
             </div>
             
@@ -774,14 +625,14 @@
               <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
               <div class="contact-text">
                 <h4>Phone</h4>
-                <p>+91-7479774932</p>
+                <p>+91-8983232685</p>
               </div>
             </div>
           </div>
           
           <div class="social-links">
-            <a href="https://github.com/akashdotdev" class="social-link"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/akashdotdev/" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
             <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
           </div>
         </div>
@@ -813,15 +664,15 @@
     </div>
   </section>
   
-  <a href="https://wa.me/917479774932" class="whatsapp-float" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp">
+  <a href="https://wa.me/8983232685" class="whatsapp-float" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp">
     <i class="fab fa-whatsapp"></i>
   </a>
 
   <footer>
     <div class="container">
-      <div class="footer-logo">AAKASH<span>SINGH</span></div>
-      <div class="footer-links"><a href="#home">Home</a><a href="#services">Services</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
-      <p class="copyright">&copy; 2026 Aakash • Full Stack Developer • Designed with ❤️ in India</p>
+      <div class="footer-logo">PREETI<span>BELE</span></div>
+      <div class="footer-links"><a href="#home">Home</a><a href="#services">Services</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+      <p class="copyright">&copy; 2026 Preeti • BIO-TECH STUDENT • Designed with ❤️ in India</p>
     </div>
   </footer>
   
@@ -836,7 +687,7 @@
     const cursor = document.querySelector('.custom-cursor');
     document.addEventListener('mousemove', e => { cursor.style.left = e.clientX + 'px'; cursor.style.top = e.clientY + 'px'; });
 
-    // New WhatsApp Form Submission Code
+    // WhatsApp Form Submission Code
     document.getElementById('contactForm').addEventListener('submit', function(e) {
       e.preventDefault(); 
       
@@ -844,8 +695,8 @@
       const email = document.getElementById('senderEmail').value;
       const message = document.getElementById('senderMessage').value;
       
-      const phoneNumber = "917479774932";
-      const whatsappText = `Hello Aakash,\n\nI am contacting you from your portfolio website.\n\n*Name:* ${name}\n*Email:* ${email}\n*Message:* ${message}`;
+      const phoneNumber = "8983232685"; 
+      const whatsappText = `Hello Preeti,\n\nI am contacting you from your portfolio website.\n\n*Name:* ${name}\n*Email:* ${email}\n*Message:* ${message}`;
       
       const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(whatsappText)}`;
       window.open(whatsappURL, '_blank');
